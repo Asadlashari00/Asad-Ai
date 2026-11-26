@@ -1,0 +1,6 @@
+{
+  "name": "ASAD AI",
+  "description": "ASAD AI — Your World. Your Intelligence. One AI. All-in-one AI assistant with multilingual chat, grounded web search, voice AI, image analysis and generation, video analysis, translation, writing, coding, document, study, and math tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
