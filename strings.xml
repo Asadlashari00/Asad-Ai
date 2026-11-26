@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ASAD AI</string>
+    <string name="app_tagline">Your World. Your Intelligence. One AI.</string>
+    <string name="firebase_notice_banner">Live Gemini AI, Cloud Sync, and Firebase Auth require enabling Firebase. Showing clearly labeled sample AI responses with local device persistence.</string>
+    <string name="nav_dashboard">Hub</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+</resources>
